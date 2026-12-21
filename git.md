@@ -1,11 +1,11 @@
 # Git
 
-![Staging and reviewing a diff](https://raw.githubusercontent.com/MiguelCock/yun/main/docs/screenshots/git.gif)
+![Staging and reviewing a diff](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.0/docs/screenshots/git.gif)
 
 Yun runs the system Git executable directly. It never constructs a shell command
 and never stores credentials.
 
-Open the **Source Control** panel with `Ctrl+Shift+G` or the top-bar Git action.
+Open the **Source Control** panel with `Ctrl+Shift+G` or the top-bar Git action; the top-bar button closes it when visible.
 
 ## Status and staging
 
@@ -41,5 +41,5 @@ History shows recent commits. `Tab` switches to the changed-file list; `Enter`
 opens a commit diff. Commit messages can span multiple lines; `Ctrl+Enter`
 commits.
 
-See the [Git backend reference](https://github.com/MiguelCock/yun/blob/main/docs/git.md) for command lines, timeouts, output
+See the [Git backend reference](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/git.md) for command lines, timeouts, output
 caps, and the security model.
