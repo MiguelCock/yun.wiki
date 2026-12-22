@@ -1,6 +1,6 @@
 # Settings and keybindings
 
-![Theme picker and live settings](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.1/docs/screenshots/settings.gif)
+![Theme dropdown and live settings](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.2/docs/screenshots/settings.gif)
 
 Open Settings with `Ctrl+,`, the top-bar settings icon, or the command
 palette. Settings are grouped into General, Appearance, Editor, Canvas,
@@ -10,7 +10,7 @@ accent-colored and divided from the next section. `Page Up`/`Page Down` and
 `Home`/`End` move through the selected list.
 
 The Integrations page includes Git, Language servers, and an AI section (group
-heading `AI`). See [AI assistant](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/ai.md) for enabling AI, inline completion,
+heading `AI`). See [AI assistant](https://github.com/MiguelCock/yun/blob/v0.7.2/docs/guide/ai.md) for enabling AI, inline completion,
 panel sessions, permissions, quick actions, and diff apply/undo.
 
 ## Config layers
@@ -68,7 +68,7 @@ never applied from project config and always save to the global layer.
   saves omit the section, and the Settings panel always edits/saves AI rows
   globally even when Project scope is selected. See
   [AI settings, trust, and commands](../ai.md#settings-config-and-project-trust-571)
-  and [AI assistant](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/ai.md).
+  and [AI assistant](https://github.com/MiguelCock/yun/blob/v0.7.2/docs/guide/ai.md).
 - `minimap` — enabled, size, and zoom threshold (`0.0` default keeps the minimap visible at every zoom; a positive value hides it at or above that zoom).
 - `skin` — preset, card/folder styles, closed height, language colours,
   per-surface images, image scope, and GIF playback. Use the **Skin** page
@@ -111,10 +111,20 @@ Bindings can also be written directly under `keymap`:
 
 ## Appearance
 
-Themes are built-in palettes; the theme picker (`Ctrl+Shift+T`) applies them
-live. UI scale, UI font, corner radius, and icon themes are under Appearance.
-File/language icon overrides can be placed in
-`<config dir>/yun/icons/<theme>/<name>.png`.
+Built-in themes are Yun Dark, Yun Light, Dracula, One Dark, Gruvbox
+(Dark, Darker, Light), Nord, Catppuccin (Mocha, Mocha Darker, Latte), Tokyo
+Night, Monokai, Solarized (Dark, Light), Kanagawa, Rose Pine, Everforest Dark,
+GitHub (Dark, Light), plus darker variants of the dark themes: `yun_dark`,
+`dracula`, `one_dark`, `gruvbox_dark`, `nord`, and `catppuccin_mocha` each have
+a `*_darker` palette.
+
+The **Theme** setting opens a scrollable dropdown with colour previews; `Enter`
+or click opens it, `Up`/`Down`, `PageUp`/`PageDown`, `Home`/`End`, and the mouse
+wheel navigate, `Enter` or click applies the highlighted theme live, and `Esc`
+cancels. Other enum settings use the same dropdown. `Ctrl+Shift+T` opens
+**Settings → Appearance** with the theme dropdown open. UI scale, UI font,
+corner radius, and icon themes are under Appearance. File/language icon
+overrides can be placed in `<config dir>/yun/icons/<theme>/<name>.png`.
 
 ## DPI
 
@@ -139,7 +149,9 @@ browser, search, panel, or docked tree closed when clicked again. The
 canvas and stays highlighted while it is open; the **Agents** button opens or
 closes the AI assistant panel (`Ctrl+Alt+A`), shows an active state while the
 panel is visible, and still opens the panel when AI is disabled so it can
-display the setup hint.
+display the setup hint. Panels docked on the same side are mutually exclusive:
+opening Explorer closes the Git panel (and vice versa), and opening Connections
+closes the AI assistant panel (and vice versa).
 
 Press `F6` (the rebindable `focus_top_bar` command) to enter `TOP BAR` keyboard
 focus, move between actions with the arrow keys, activate with `Enter` or

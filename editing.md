@@ -1,6 +1,6 @@
 # Editing
 
-![Editing a C3 card](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.1/docs/screenshots/edit.gif)
+![Editing a C3 card](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.2/docs/screenshots/edit.gif)
 
 Yun's editor is a piece-table text buffer with syntax highlighting from
 tree-sitter. Each card keeps its own cursor, scroll position, undo history, and
@@ -71,7 +71,7 @@ closes it, `zo` opens it, `zM` folds all regions, and `zR` unfolds all.
 
 Grammars are loaded lazily from the release's `grammars/` directory (install the
 optional `-grammars` pack next to the executable, or set `YUN_GRAMMAR_DIR`; see
-[Getting started](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/getting-started.md)). Yun supports C3, C, C++, C#, Go, Rust,
+[Getting started](https://github.com/MiguelCock/yun/blob/v0.7.2/docs/guide/getting-started.md)). Yun supports C3, C, C++, C#, Go, Rust,
 Zig, Odin, V, Nim, Python, JavaScript,
 TypeScript, TSX, JSON, YAML, TOML, SQL, Bash, XML, Diff, Dockerfile, INI, CSV,
 HCL, Nix, GraphQL, CSS, SCSS, Sass, Less, HTML, Vue, HEEx, Lua, PHP, Ruby, R,
@@ -256,5 +256,5 @@ flags, and the complete Ex command set.
 
 ## Next
 
-- [Search, symbols, and connections](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/search.md)
-- [Settings and keybindings](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/settings.md)
+- [Search, symbols, and connections](https://github.com/MiguelCock/yun/blob/v0.7.2/docs/guide/search.md)
+- [Settings and keybindings](https://github.com/MiguelCock/yun/blob/v0.7.2/docs/guide/settings.md)
