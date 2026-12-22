@@ -1,6 +1,6 @@
 # Settings and keybindings
 
-![Theme picker and live settings](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.0/docs/screenshots/settings.gif)
+![Theme picker and live settings](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.1/docs/screenshots/settings.gif)
 
 Open Settings with `Ctrl+,`, the top-bar settings icon, or the command
 palette. Settings are grouped into General, Appearance, Editor, Canvas,
@@ -10,7 +10,7 @@ accent-colored and divided from the next section. `Page Up`/`Page Down` and
 `Home`/`End` move through the selected list.
 
 The Integrations page includes Git, Language servers, and an AI section (group
-heading `AI`). See [AI assistant](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/guide/ai.md) for enabling AI, inline completion,
+heading `AI`). See [AI assistant](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/ai.md) for enabling AI, inline completion,
 panel sessions, permissions, quick actions, and diff apply/undo.
 
 ## Config layers
@@ -68,7 +68,7 @@ never applied from project config and always save to the global layer.
   saves omit the section, and the Settings panel always edits/saves AI rows
   globally even when Project scope is selected. See
   [AI settings, trust, and commands](../ai.md#settings-config-and-project-trust-571)
-  and [AI assistant](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/guide/ai.md).
+  and [AI assistant](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/ai.md).
 - `minimap` — enabled, size, and zoom threshold (`0.0` default keeps the minimap visible at every zoom; a positive value hides it at or above that zoom).
 - `skin` — preset, card/folder styles, closed height, language colours,
   per-surface images, image scope, and GIF playback. Use the **Skin** page
@@ -132,12 +132,14 @@ render, monitor, DPI, theme, asset, and working-directory diagnostics to stderr.
 icon-first: labels expand on hover or keyboard selection. When docked to `left`
 or `right`, it uses the same compact thickness as the top/bottom bar height and
 shows an icon-only rail with tooltips. It includes New, Open, Save, Search, Git,
-Console, Connections, Arrows, Settings, and Agents actions. New File, Open,
-Search, Git, Console, and Connections toggle their prompt, browser, search, or
-panel closed when clicked again. The **Agents** button opens or closes the AI
-assistant panel (`Ctrl+Alt+A`), shows an active state while the panel is
-visible, and still opens the panel when AI is disabled so it can display the
-setup hint.
+Console, Connections, Explorer, Arrows, Settings, and Agents actions. New File,
+Open, Search, Git, Console, Connections, and Explorer toggle their prompt,
+browser, search, panel, or docked tree closed when clicked again. The
+**Explorer** button (`Ctrl+Shift+E`) toggles the project tree panel beside the
+canvas and stays highlighted while it is open; the **Agents** button opens or
+closes the AI assistant panel (`Ctrl+Alt+A`), shows an active state while the
+panel is visible, and still opens the panel when AI is disabled so it can
+display the setup hint.
 
 Press `F6` (the rebindable `focus_top_bar` command) to enter `TOP BAR` keyboard
 focus, move between actions with the arrow keys, activate with `Enter` or

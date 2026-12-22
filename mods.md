@@ -28,5 +28,5 @@ editor. Rendering and input capabilities are opt-in:
 Mods are trusted local code once enabled; the budgets are a stability guard, not
 a security boundary against a malicious local mod.
 
-See the [mods reference](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/mods.md) for the loading rules, event list, API,
+See the [mods reference](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/mods.md) for the loading rules, event list, API,
 and examples.

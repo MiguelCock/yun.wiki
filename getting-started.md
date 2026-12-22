@@ -63,6 +63,6 @@ buffers exist.
 
 ## Next
 
-- [Canvas and navigation](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/guide/canvas.md)
-- [Editing](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/guide/editing.md)
-- [Settings and keybindings](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/guide/settings.md)
+- [Canvas and navigation](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/canvas.md)
+- [Editing](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/editing.md)
+- [Settings and keybindings](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/settings.md)

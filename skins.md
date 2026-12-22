@@ -1,6 +1,6 @@
 # Skins
 
-![Theme picker and live settings](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.0/docs/screenshots/settings.gif)
+![Theme picker and live settings](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.1/docs/screenshots/settings.gif)
 
 Yun can draw a PNG, JPG, JPEG, JFIF, GIF, or BMP image on each UI surface:
 the app background, cards, card titles, editors, closed cards, folders, folder
@@ -67,7 +67,7 @@ Skins are stored under `"skin"` in the global config
 (`<config dir>/yun/config.json`) or a project `.yun/config.json`. Project
 values override global values field-by-field, and unset surface values use the
 defaults of 0.25 opacity and 24 FPS. See the
-[skins technical reference](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/skin.md) for the full schema, presets, and
+[skins technical reference](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/skin.md) for the full schema, presets, and
 style options.
 
 ## Style profiles

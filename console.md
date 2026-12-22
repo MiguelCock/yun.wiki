@@ -1,6 +1,6 @@
 # Console
 
-![Running commands in the console](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.0/docs/screenshots/console.gif)
+![Running commands in the console](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.1/docs/screenshots/console.gif)
 
 The bottom console opens a persistent interactive shell when a PTY is available
 and keeps output in scrollable sessions. A one-shot command runner remains

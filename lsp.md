@@ -44,5 +44,5 @@ Diagnostics appear on cards and in the Problems panel.
 - Some servers need a project manifest or build file in the root.
 - Language server stdout/stderr is captured in the LSP log/console.
 
-See the [technical LSP reference](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/lsp.md) for supported ids, defaults, and
+See the [technical LSP reference](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/lsp.md) for supported ids, defaults, and
 protocol details.

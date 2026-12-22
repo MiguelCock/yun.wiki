@@ -14,7 +14,7 @@ The AI settings live under **Settings → Integrations → AI** in clearly separ
 groups (`Agent (ACP)`, `Built-in model (optional)`, `Inline completion and
 limits`, `Context and permissions`) and are global-only (project
 `.yun/config.json` values under `ai` are ignored with a warning). See
-[AI settings, trust, and the provider matrix](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/ai.md) for the complete
+[AI settings, trust, and the provider matrix](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/ai.md) for the complete
 settings, provider, ACP, and security reference.
 
 ## Enabling AI
@@ -569,6 +569,6 @@ accept/undo. Visual states `ai-ghost` (index 53), `ai-chat-streaming`,
 `ai-focus-resize`, `ai-model-picker`, and `ai-rich-transcript` cover inline
 ghost text, streaming chat, a permission card, multi-file diff preview, slash
 autocomplete, panel context menus, the focus-mode panel inset, the searchable
-model chooser, and rich Markdown/ANSI code/diff transcript formatting (62 total
+model chooser, and rich Markdown/ANSI code/diff transcript formatting (66 total
 visual states). The deterministic fake ACP reply also includes Markdown and SGR
 output.

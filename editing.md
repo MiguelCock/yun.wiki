@@ -1,6 +1,6 @@
 # Editing
 
-![Editing a C3 card](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.0/docs/screenshots/edit.gif)
+![Editing a C3 card](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.1/docs/screenshots/edit.gif)
 
 Yun's editor is a piece-table text buffer with syntax highlighting from
 tree-sitter. Each card keeps its own cursor, scroll position, undo history, and
@@ -33,6 +33,8 @@ reload it or keep your buffer.
 - Comments: `Ctrl+/` toggles line comments using the language's token
   (`//`, `#`, `--`, `%`, or a block-comment fallback such as `<!-- -->`);
   `Shift+Alt+A` toggles block comments when the language has them
+- Folding: `Ctrl+Shift+[` toggles the fold at the cursor, `Ctrl+Alt+[` folds
+  all, and `Ctrl+Alt+]` unfolds all; click a gutter fold marker to toggle it
 - Find/replace in file: `Ctrl+F` / `Ctrl+H` (replace current/all updates the card and is undoable)
 
 `editor.auto_closing_pairs` (on by default) inserts matching `()` `[]` `{}`
@@ -47,11 +49,29 @@ semantics while still sharing LSP completion triggers and refiltering.
 Copying or cutting with no selection uses the current line. Pasting normalizes
 `CRLF`/`CR` line endings to `LF`.
 
+## Code folding
+
+Foldable regions come from the active language's tree-sitter tree plus matched
+`{}` `()` `[]` delimiters spanning multiple lines, so braces, brackets,
+parentheses, and syntax blocks (for example Python `def`/`if`/`class` blocks
+and Nim-style indented blocks) fold without matching delimiters inside comments
+or strings. Gutter chevrons mark foldable headers; a collapsed fold draws a
+triple-dot placeholder with the hidden line count next to the header line and
+hides the covered lines from rendering, selection, diagnostics, find highlights,
+minimap viewport, caret mapping, and vertical/page movement. Moving into a
+hidden range clamps to its header; jumping to a folded line (find, symbols,
+go-to-definition, LSP, search) expands the fold first. Edits before or inside a
+fold shift its range, and invalidated folds are dropped safely.
+
+Folded ranges are stored per card in `.yun/workspace.json` and restored when the
+project reopens. In Vim Normal mode, `za` toggles the fold at the cursor, `zc`
+closes it, `zo` opens it, `zM` folds all regions, and `zR` unfolds all.
+
 ## Syntax highlighting
 
 Grammars are loaded lazily from the release's `grammars/` directory (install the
 optional `-grammars` pack next to the executable, or set `YUN_GRAMMAR_DIR`; see
-[Getting started](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/guide/getting-started.md)). Yun supports C3, C, C++, C#, Go, Rust,
+[Getting started](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/getting-started.md)). Yun supports C3, C, C++, C#, Go, Rust,
 Zig, Odin, V, Nim, Python, JavaScript,
 TypeScript, TSX, JSON, YAML, TOML, SQL, Bash, XML, Diff, Dockerfile, INI, CSV,
 HCL, Nix, GraphQL, CSS, SCSS, Sass, Less, HTML, Vue, HEEx, Lua, PHP, Ruby, R,
@@ -216,9 +236,12 @@ input-script smoke scenario for Normal/Insert editing, undo/redo, `:s`, and
 operators, focus mode, `/`/`?` search prompts, transient messages, and hiding
 while the console is focused.
 
-Out of scope: Vimscript, plugins, custom mappings, folding, windows/splits/
-tabs, marks, visual block mode, `H`/`M`/`L`, full Vim regular expressions and
-substitute flags, and the complete Ex command set.
+Vim fold commands: `za` toggles the fold at the cursor, `zc` closes it, `zo`
+opens it, `zM` folds all regions, and `zR` unfolds all.
+
+Out of scope: Vimscript, plugins, custom mappings, windows/splits/tabs, marks,
+visual block mode, `H`/`M`/`L`, full Vim regular expressions and substitute
+flags, and the complete Ex command set.
 
 ## File handling
 
@@ -233,5 +256,5 @@ substitute flags, and the complete Ex command set.
 
 ## Next
 
-- [Search, symbols, and connections](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/guide/search.md)
-- [Settings and keybindings](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/guide/settings.md)
+- [Search, symbols, and connections](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/search.md)
+- [Settings and keybindings](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/settings.md)

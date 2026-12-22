@@ -1,6 +1,6 @@
 # Search, symbols, and connections
 
-![Project-wide search](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.0/docs/screenshots/search.gif)
+![Project-wide search](https://raw.githubusercontent.com/MiguelCock/yun/v0.7.1/docs/screenshots/search.gif)
 
 ## Find in the current file
 
@@ -56,7 +56,8 @@ server is running.
 - external packages that do not resolve inside the project.
 
 Click a row to jump to the import or usage. Jumps expand collapsed folders,
-open closed target cards, and briefly highlight the destination line. Hovering
+unfold code folds in the target range, open closed target cards, and briefly
+highlight the destination line. Hovering
 an import arrow also fills the panel; clicking the arrow navigates to its source
 or target.
 
@@ -65,4 +66,4 @@ no project card to point at.
 
 ## Next
 
-- [Import arrows](https://github.com/MiguelCock/yun/blob/v0.7.0/docs/guide/imports.md)
+- [Import arrows](https://github.com/MiguelCock/yun/blob/v0.7.1/docs/guide/imports.md)
